@@ -20,3 +20,15 @@ store and search for all textures. More about this later.
 Choose a folder to be the archive. You can do this by expanding the add-on's box in preferences.
 Keep in mind that the archive folder can get quite large and will contain many textures.
 
+### Installing to the Archive
+
+The archive is empty to start with. First, download textures from [AmbientCG](https://ambientcg.com).
+Make sure you download PBR textures, not decals, models, or HDRIs. Save the downloaded zip files
+somewhere. Do not rename the files, as the add-on uses the file name.
+
+The add-on's UI can be found in Properties > Material > AmbientCG. Click on the button "Install Files
+to Archive" and locate the downloaded zip files. Repeat for each zip file.
+
+![image](https://user-images.githubusercontent.com/64878874/176035930-167e347c-0b99-4073-a8d8-22ce0e7d3446.png)
+
+After installing, click "Refresh" and you should see the installed materials show up.

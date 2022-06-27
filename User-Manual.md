@@ -38,7 +38,24 @@ After installing, click "Refresh" and you should see the installed materials sho
 Select a material in the box. There are a few options available:
 
 Action: What to do with the selected material?
+
 - Create Node Group: Creates a node group but not a material datablock.
 - Create Material: Creates both node group and material datablock. Does not apply the material.
 - Apply to Active Slot: Sets active object's active material slot to the material.
 - Apply to New Slot: Creates new material slot and applies the material.
+
+File Action: How to handle the texture files?
+
+- Symlink to Project: Create a symbolic link (kind of like a link on a website) from the blend file's
+  project directory linking to the archive directory. This saves disk space and is safe, because
+  the blend file's location can be moved with the symlink. Symlinks are not available on Windows.
+- Copy to Project: Copies texture files to blend file's directory. Similar to a symlink, the blend
+  file can be moved with the texture files. This uses more disk space.
+- Reference Archive: Don't copy files, and image textures load directly from the archive. This is
+  not safe, because Blender uses relative paths. Blender will not be able to read the textures if the
+  blend file is moved. However, this option is useful for small projects where you don't want to create
+  a folder for textures.
+
+You can change where textures are copied or symlinked from the Folder property.
+
+After adjusting the choices, click "Load Material" to load the material.

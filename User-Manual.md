@@ -32,3 +32,13 @@ to Archive" and locate the downloaded zip files. Repeat for each zip file.
 ![image](https://user-images.githubusercontent.com/64878874/176035930-167e347c-0b99-4073-a8d8-22ce0e7d3446.png)
 
 After installing, click "Refresh" and you should see the installed materials show up.
+
+### Using Materials
+
+Select a material in the box. There are a few options available:
+
+Action: What to do with the selected material?
+- Create Node Group: Creates a node group but not a material datablock.
+- Create Material: Creates both node group and material datablock. Does not apply the material.
+- Apply to Active Slot: Sets active object's active material slot to the material.
+- Apply to New Slot: Creates new material slot and applies the material.

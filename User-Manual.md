@@ -24,7 +24,7 @@ Keep in mind that the archive folder can get quite large and will contain many t
 
 The archive is empty to start with. First, download textures from [AmbientCG](https://ambientcg.com).
 Make sure you download PBR textures, not decals, models, or HDRIs. Save the downloaded zip files
-somewhere. Do not rename the files, as the add-on uses the file name.
+somewhere **not in the archive**. Do not rename the files, as the add-on uses the file name.
 
 The add-on's UI can be found in Properties > Material > AmbientCG. Click on the button "Install Files
 to Archive" and locate the downloaded zip files. Repeat for each zip file.
@@ -56,6 +56,8 @@ File Action: How to handle the texture files?
   blend file is moved. However, this option is useful for small projects where you don't want to create
   a folder for textures.
 
-You can change where textures are copied or symlinked from the Folder property.
+You can change where textures are copied or symlinked from the Folder property. If your blend file is
+not saved, the default path is your home directory. In cases where you don't save the blend, it may
+be better to choose "Reference Archive".
 
 After adjusting the choices, click "Load Material" to load the material.

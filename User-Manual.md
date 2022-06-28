@@ -17,8 +17,9 @@ Save it somewhere, and install from Blender's preferences:
 Next, we need to choose an archive directory. The archive directory is where the add-on will
 store and search for all textures. More about this later.
 
-Choose a folder to be the archive. You can do this by expanding the add-on's box in preferences.
-Keep in mind that the archive folder can get quite large and will contain many textures.
+Create a new folder to be the archive. You can do this by expanding the add-on's box in
+preferences and choosing a directory. Keep in mind that the archive folder can get quite
+large and will contain many textures.
 
 ### Installing to the Archive
 

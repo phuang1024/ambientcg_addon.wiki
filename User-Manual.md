@@ -42,6 +42,9 @@ The project folder is specific to one project or blend file. This is where you s
 It is usually separate from the archive. When you use the add-on, textures are either copied or
 linked (see below) from the archive to the project directory.
 
+If you don't save the blend file (e.g. for a 1 minute project), the project directory is your home
+directory (`C:\Users\username` on Windows and `/home/username` on Linux).
+
 ### Using Materials
 
 Select a material in the box. There are a few options available:
@@ -77,8 +80,8 @@ Project
 |__ project.blend
 ```
 
-If your blend file is
-not saved, the default path is your home directory. In cases where you don't save the blend, it may
-be better to choose "Reference Archive".
+If your blend file is not saved, the default path is your home directory. In cases where you don't
+save the blend, it may be better to choose "Reference Archive" to avoid putting textures in your
+home directory.
 
 After adjusting the choices, click "Load Material" to load the material.

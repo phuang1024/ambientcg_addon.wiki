@@ -33,6 +33,15 @@ to Archive" and locate the downloaded zip files. Repeat for each zip file.
 
 After installing, click "Refresh" and you should see the installed materials show up.
 
+### Archive Directory vs Project Directory
+
+The archive is a local database of textures stored somewhere on your computer. It starts out empty,
+and grows as you add more materials to it.
+
+The project folder is specific to one project or blend file. This is where you save the blend file.
+It is usually separate from the archive. When you use the add-on, textures are either copied or
+linked (see below) from the archive to the project directory.
+
 ### Using Materials
 
 Select a material in the box. There are a few options available:
@@ -56,7 +65,19 @@ File Action: How to handle the texture files?
   blend file is moved. However, this option is useful for small projects where you don't want to create
   a folder for textures.
 
-You can change where textures are copied or symlinked from the Folder property. If your blend file is
+You can change where textures are copied or symlinked from the Folder property. For example, setting
+the folder to "//textures" will result in this folder structure:
+
+```
+Project
+|__ textures
+|   |__ Wood001
+|   ...
+|
+|__ project.blend
+```
+
+If your blend file is
 not saved, the default path is your home directory. In cases where you don't save the blend, it may
 be better to choose "Reference Archive".
 
